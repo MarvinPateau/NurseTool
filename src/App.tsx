@@ -5,6 +5,7 @@
 
 import React, { useState } from 'react';
 import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Home, Droplets, Settings as SettingsIcon, StickyNote, Calendar } from 'lucide-react';
 import Dashboard from './components/Dashboard';
 import Perfusions from './components/Perfusions';
@@ -27,6 +28,7 @@ export default function App() {
   return (
     <div className="flex flex-col h-screen bg-black text-zinc-50 font-sans overflow-hidden">
       <Analytics />
+      <SpeedInsights />
       {/* Header */}
       <header className="pt-safe pb-2 px-6 bg-black flex-shrink-0 z-10 pt-12 flex items-center justify-between">
         <h1 className="text-3xl font-display font-bold text-white tracking-tighter">
